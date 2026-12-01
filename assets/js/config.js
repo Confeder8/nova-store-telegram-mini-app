@@ -16,12 +16,12 @@
 export const config = {
   /* ---- Brand -------------------------------------------------------------------------- */
   brand: {
-    name: 'Nova Store',        // full name shown in the app bar / about
-    shortName: 'Nova',         // compact name (badges, titles)
+    name: 'Confeder8 Digital Hub Store',        // full name shown in the app bar / about
+    shortName: 'Confeder8',         // compact name (badges, titles)
     tagline: 'Shop smarter, right inside chat',
     logoEmoji: '🛍️',           // quick logo; set logoSvg to use custom artwork instead
     logoSvg: null,             // e.g. '<svg ...>...</svg>' — overrides logoEmoji when set
-    author: 'unusdon',
+    author: 'confeder8',
     supportUrl: '',            // optional external help/support link
   },
 
@@ -48,8 +48,8 @@ export const config = {
 
   /* ---- Currency & formatting ---------------------------------------------------------- */
   currency: {
-    code: 'USD',
-    symbol: '$',
+    code: 'INR',
+    symbol: '₹',
     position: 'before',        // 'before' => $9.99, 'after' => 9.99$
     decimals: 2,
     thousands: ',',
