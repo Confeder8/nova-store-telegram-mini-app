@@ -65,6 +65,7 @@ export const config = {
     enablePromo: true,
     promoCodes: {
       SAVE20:    { type: 'percentage', value: 20,   label: '20% off' },
+      FESTIVE15: { type: 'percentage', value: 15, label: '15% off' },
       WELCOME10: { type: 'percentage', value: 10,   label: '10% off your first order' },
       FREESHIP:  { type: 'fixed',      value: 9.99, label: 'Free shipping' },
     },
