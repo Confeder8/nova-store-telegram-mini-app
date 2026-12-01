@@ -58,7 +58,7 @@ export const config = {
 
   /* ---- Commerce rules ----------------------------------------------------------------- */
   commerce: {
-    taxRate: 0.08,             // 8%
+    taxRate: 0.18,             // 18%
     shippingFlat: 9.99,        // charged when the cart has physical items
     freeShippingThreshold: 150,// subtotal at/above which shipping is free (0 to disable)
     maxQtyPerItem: 10,
